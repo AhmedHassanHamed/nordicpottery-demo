@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piece — Nordic Pottery</title>
+<meta name="description" content="A handmade stoneware piece from Nordic Pottery, Falköping, Sweden.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Oswald:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="images/web/logo.webp">
+</head>
+<body>
+<div class="announce">Handmade in Falköping, Sweden · Free shipping on every order</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <img src="images/web/logo.webp" alt="Nordic Pottery">
+      <span>Nordic Pottery</span>
+    </a>
+    <nav class="nav">
+      <a href="shop.html">Shop</a>
+      <a href="shop.html?cat=matcha">Matcha</a>
+      <a href="shop.html?cat=cups">Mugs &amp; cups</a>
+      <a href="about.html">The studio</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:16px">
+      <button class="menu-btn">Menu</button>
+      <a class="cart-link" href="cart.html">Bag <span class="cart-count" data-cart-count>0</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="pdp">
+  <div class="pdp">
+    <div class="gallery">
+      <div class="thumbs" id="thumbs"></div>
+      <div class="gallery-main"><img id="gallery-main" src="" alt=""></div>
+    </div>
+    <div class="pdp-info">
+      <p class="eyebrow" id="pdp-cat"></p>
+      <h1 id="pdp-name"></h1>
+      <div class="pdp-price" id="pdp-price"></div>
+      <p class="pdp-note">Handmade in Sweden · free shipping · lead-free food-safe glaze</p>
+
+      <div class="pdp-desc" id="pdp-desc"></div>
+
+      <div class="buy">
+        <div class="qty">
+          <button id="qty-minus" aria-label="Decrease quantity">−</button>
+          <input id="qty" value="1" readonly aria-label="Quantity">
+          <button id="qty-plus" aria-label="Increase quantity">+</button>
+        </div>
+        <button class="btn block" id="add">Add to bag</button>
+      </div>
+
+      <div class="accordion">
+        <div class="acc-item open">
+          <button class="acc-btn">Details <span>+</span></button>
+          <div class="acc-body" id="pdp-details"></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn">Production &amp; shipping <span>+</span></button>
+          <div class="acc-body">
+            <ul>
+              <li>Made to order pieces are thrown after the order is placed: 3–6 weeks in the studio.</li>
+              <li>Shipping is free. Around one week within Europe, one to two weeks to the US.</li>
+              <li>Each piece is packed by hand in the studio.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn">Care <span>+</span></button>
+          <div class="acc-body">
+            <ul>
+              <li>Microwave and dishwasher safe.</li>
+              <li>Glazes are lead-free and food tested.</li>
+              <li>Small variations in size, colour and shape are part of the handmade character.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section style="padding-bottom:96px">
+    <div class="section-head">
+      <h2 style="font-size:clamp(22px,2.2vw,28px)">You may also like</h2>
+      <a class="link-arrow" href="shop.html">All pieces</a>
+    </div>
+    <div class="grid" id="related"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span>Nordic Pottery</span>
+        <p>Handmade stoneware from a small studio outside Falköping, Sweden. Thrown, glazed and fired by hand.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="shop.html">All pieces</a>
+        <a href="shop.html?cat=cups">Mugs &amp; cups</a>
+        <a href="shop.html?cat=matcha">Matcha</a>
+        <a href="shop.html?cat=home">Home</a>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <a href="about.html">About</a>
+        <a href="about.html#process">How it's made</a>
+        <a href="about.html#shipping">Shipping &amp; care</a>
+      </div>
+      <div>
+        <h4>Bag</h4>
+        <a href="cart.html">Your bag</a>
+        <a href="shop.html">Continue shopping</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="preview-note">Preview build · a proposed storefront for Nordic Pottery. Not a live shop.</span>
+      <span class="credit">Design &amp; development — <a href="https://ahmedhassanhamed.github.io/AhmedHassanHamed/" target="_blank" rel="noopener">Ahmed Hassan</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
